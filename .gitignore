@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Binarios compilados (sin extensión)
+*.out
+a.out
+compilador
+scanner
+analizador
+Analizador
+lista
+tabla_simbolos
+escaner_microsintaxis
+Ejercicio1
+
+# Objetos
+*.o
+
+# Archivos generados por Flex/Bison
+lex.yy.c
+compilador.tab.c
+compilador.tab.h

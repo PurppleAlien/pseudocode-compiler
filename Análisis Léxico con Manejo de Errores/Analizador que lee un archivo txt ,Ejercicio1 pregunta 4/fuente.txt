@@ -1,0 +1,3 @@
+Este es un texto para indicar cuántas palabras comienzan con vocal y con consonante. 
+Las 2 cadenas 1010101 y 000101 representan números binarios.
+

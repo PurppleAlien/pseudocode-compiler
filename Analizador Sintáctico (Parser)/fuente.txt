@@ -1,0 +1,34 @@
+NOMBRE PROGRAMA _nombre_programa;
+
+VARIABLES
+	_num :: ENTERO;
+	_suma, _variable1,  _variable2 :: ENTERO;
+	_letra :: CARACTER;
+	_temperatura :: FLOTANTE;
+INICIO
+
+	MOSTRAR("HOLA");
+	LEER(_variable);
+
+	ITERAR  10 VECES
+	INICIO
+		MOSTRAR("\nIntroduce un entero: ");
+		LEER(_num);
+		SI _num < _num ENTONCES
+		INICIO
+			MOSTRAR("\nAqui falta asignacion");
+		FIN;
+	FIN;
+	
+	SI _num = _num ENTONCES
+	INICIO
+		MOSTRAR("\nHola");
+	FIN
+	SINO
+	INICIO
+		MOSTRAR("\nResultado: ",_resultado);
+		_velocidad := 30;
+	FIN;
+	
+	
+FIN.

@@ -1,0 +1,10 @@
+// Código fuente de prueba
+ITERAR 5 VECES
+INICIO
+    // Aquí podrían ir instrucciones adicionales
+FIN
+
+ITERAR 3 VECES
+INICIO
+    // Ejemplo de bloque vacío
+FIN
